@@ -1,0 +1,8 @@
+joblib>=1.4
+matplotlib>=3.9
+pandas>=2.2
+scikit-learn>=1.6
+streamlit>=1.40
+
+ipynb
+jupyter

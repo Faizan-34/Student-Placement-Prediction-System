@@ -1,0 +1,657 @@
+{
+  "dataset": {
+    "rows": 100000,
+    "columns": 26,
+    "column_names": [
+      "student_id",
+      "age",
+      "gender",
+      "cgpa",
+      "branch",
+      "college_tier",
+      "internships_count",
+      "projects_count",
+      "certifications_count",
+      "coding_skill_score",
+      "aptitude_score",
+      "communication_skill_score",
+      "logical_reasoning_score",
+      "hackathons_participated",
+      "github_repos",
+      "linkedin_connections",
+      "mock_interview_score",
+      "attendance_percentage",
+      "backlogs",
+      "extracurricular_score",
+      "leadership_score",
+      "volunteer_experience",
+      "sleep_hours",
+      "study_hours_per_day",
+      "placement_status",
+      "salary_package_lpa"
+    ],
+    "dtypes": {
+      "student_id": "int64",
+      "age": "int64",
+      "gender": "str",
+      "cgpa": "float64",
+      "branch": "str",
+      "college_tier": "str",
+      "internships_count": "int64",
+      "projects_count": "int64",
+      "certifications_count": "int64",
+      "coding_skill_score": "float64",
+      "aptitude_score": "float64",
+      "communication_skill_score": "float64",
+      "logical_reasoning_score": "float64",
+      "hackathons_participated": "int64",
+      "github_repos": "int64",
+      "linkedin_connections": "int64",
+      "mock_interview_score": "float64",
+      "attendance_percentage": "float64",
+      "backlogs": "int64",
+      "extracurricular_score": "float64",
+      "leadership_score": "float64",
+      "volunteer_experience": "str",
+      "sleep_hours": "float64",
+      "study_hours_per_day": "float64",
+      "placement_status": "str",
+      "salary_package_lpa": "float64"
+    },
+    "missing_values": {
+      "student_id": 0,
+      "age": 0,
+      "gender": 0,
+      "cgpa": 0,
+      "branch": 0,
+      "college_tier": 0,
+      "internships_count": 0,
+      "projects_count": 0,
+      "certifications_count": 0,
+      "coding_skill_score": 0,
+      "aptitude_score": 0,
+      "communication_skill_score": 0,
+      "logical_reasoning_score": 0,
+      "hackathons_participated": 0,
+      "github_repos": 0,
+      "linkedin_connections": 0,
+      "mock_interview_score": 0,
+      "attendance_percentage": 0,
+      "backlogs": 0,
+      "extracurricular_score": 0,
+      "leadership_score": 0,
+      "volunteer_experience": 0,
+      "sleep_hours": 0,
+      "study_hours_per_day": 0,
+      "placement_status": 0,
+      "salary_package_lpa": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_student_ids": 0,
+    "numeric_iqr_outlier_counts": {
+      "age": 0,
+      "cgpa": 361,
+      "internships_count": 6565,
+      "projects_count": 1176,
+      "certifications_count": 438,
+      "coding_skill_score": 341,
+      "aptitude_score": 355,
+      "communication_skill_score": 326,
+      "logical_reasoning_score": 362,
+      "hackathons_participated": 49,
+      "github_repos": 2163,
+      "linkedin_connections": 0,
+      "mock_interview_score": 399,
+      "attendance_percentage": 373,
+      "backlogs": 1481,
+      "extracurricular_score": 325,
+      "leadership_score": 302,
+      "sleep_hours": 0,
+      "study_hours_per_day": 353
+    },
+    "target_counts": {
+      "Not Placed": 45541,
+      "Placed": 54459
+    },
+    "class_balance": {
+      "Placed": 0.54459,
+      "Not Placed": 0.45541
+    },
+    "feature_columns": [
+      "age",
+      "gender",
+      "cgpa",
+      "branch",
+      "college_tier",
+      "internships_count",
+      "projects_count",
+      "certifications_count",
+      "coding_skill_score",
+      "aptitude_score",
+      "communication_skill_score",
+      "logical_reasoning_score",
+      "hackathons_participated",
+      "github_repos",
+      "linkedin_connections",
+      "mock_interview_score",
+      "attendance_percentage",
+      "backlogs",
+      "extracurricular_score",
+      "leadership_score",
+      "volunteer_experience",
+      "sleep_hours",
+      "study_hours_per_day"
+    ],
+    "numeric_summary": {
+      "student_id": {
+        "count": 100000.0,
+        "mean": 50000.5,
+        "std": 28867.658,
+        "min": 1.0,
+        "25%": 25000.75,
+        "50%": 50000.5,
+        "75%": 75000.25,
+        "max": 100000.0
+      },
+      "age": {
+        "count": 100000.0,
+        "mean": 21.006,
+        "std": 2.0,
+        "min": 18.0,
+        "25%": 19.0,
+        "50%": 21.0,
+        "75%": 23.0,
+        "max": 24.0
+      },
+      "cgpa": {
+        "count": 100000.0,
+        "mean": 7.497,
+        "std": 0.993,
+        "min": 4.5,
+        "25%": 6.82,
+        "50%": 7.5,
+        "75%": 8.18,
+        "max": 10.0
+      },
+      "internships_count": {
+        "count": 100000.0,
+        "mean": 1.502,
+        "std": 1.225,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 8.0
+      },
+      "projects_count": {
+        "count": 100000.0,
+        "mean": 3.002,
+        "std": 1.732,
+        "min": 0.0,
+        "25%": 2.0,
+        "50%": 3.0,
+        "75%": 4.0,
+        "max": 13.0
+      },
+      "certifications_count": {
+        "count": 100000.0,
+        "mean": 2.005,
+        "std": 1.417,
+        "min": 0.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 11.0
+      },
+      "coding_skill_score": {
+        "count": 100000.0,
+        "mean": 69.825,
+        "std": 14.695,
+        "min": 20.0,
+        "25%": 59.808,
+        "50%": 70.006,
+        "75%": 80.059,
+        "max": 100.0
+      },
+      "aptitude_score": {
+        "count": 100000.0,
+        "mean": 64.988,
+        "std": 14.844,
+        "min": 20.0,
+        "25%": 54.895,
+        "50%": 65.011,
+        "75%": 75.079,
+        "max": 100.0
+      },
+      "communication_skill_score": {
+        "count": 100000.0,
+        "mean": 67.961,
+        "std": 13.847,
+        "min": 20.0,
+        "25%": 58.588,
+        "50%": 67.973,
+        "75%": 77.504,
+        "max": 100.0
+      },
+      "logical_reasoning_score": {
+        "count": 100000.0,
+        "mean": 65.932,
+        "std": 14.827,
+        "min": 20.0,
+        "25%": 55.941,
+        "50%": 66.004,
+        "75%": 76.114,
+        "max": 100.0
+      },
+      "hackathons_participated": {
+        "count": 100000.0,
+        "mean": 1.001,
+        "std": 0.998,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 1.0,
+        "75%": 2.0,
+        "max": 8.0
+      },
+      "github_repos": {
+        "count": 100000.0,
+        "mean": 4.005,
+        "std": 2.005,
+        "min": 0.0,
+        "25%": 3.0,
+        "50%": 4.0,
+        "75%": 5.0,
+        "max": 16.0
+      },
+      "linkedin_connections": {
+        "count": 100000.0,
+        "mean": 524.559,
+        "std": 274.993,
+        "min": 50.0,
+        "25%": 287.0,
+        "50%": 523.0,
+        "75%": 764.0,
+        "max": 999.0
+      },
+      "mock_interview_score": {
+        "count": 100000.0,
+        "mean": 69.989,
+        "std": 11.937,
+        "min": 20.0,
+        "25%": 61.973,
+        "50%": 70.027,
+        "75%": 78.122,
+        "max": 100.0
+      },
+      "attendance_percentage": {
+        "count": 100000.0,
+        "mean": 84.73,
+        "std": 9.416,
+        "min": 50.0,
+        "25%": 78.326,
+        "50%": 85.019,
+        "75%": 91.783,
+        "max": 100.0
+      },
+      "backlogs": {
+        "count": 100000.0,
+        "mean": 0.498,
+        "std": 0.708,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 1.0,
+        "max": 6.0
+      },
+      "extracurricular_score": {
+        "count": 100000.0,
+        "mean": 59.894,
+        "std": 19.55,
+        "min": 0.0,
+        "25%": 46.539,
+        "50%": 60.079,
+        "75%": 73.55,
+        "max": 100.0
+      },
+      "leadership_score": {
+        "count": 100000.0,
+        "mean": 54.938,
+        "std": 19.781,
+        "min": 0.0,
+        "25%": 41.432,
+        "50%": 55.076,
+        "75%": 68.53,
+        "max": 100.0
+      },
+      "sleep_hours": {
+        "count": 100000.0,
+        "mean": 6.983,
+        "std": 1.468,
+        "min": 3.0,
+        "25%": 6.0,
+        "50%": 7.0,
+        "75%": 8.0,
+        "max": 10.0
+      },
+      "study_hours_per_day": {
+        "count": 100000.0,
+        "mean": 3.523,
+        "std": 1.471,
+        "min": 0.5,
+        "25%": 2.5,
+        "50%": 3.5,
+        "75%": 4.5,
+        "max": 10.0
+      },
+      "salary_package_lpa": {
+        "count": 100000.0,
+        "mean": 7.252,
+        "std": 6.735,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 11.1,
+        "75%": 13.47,
+        "max": 20.44
+      }
+    },
+    "unique_values": {
+      "gender": [
+        "Female",
+        "Male"
+      ],
+      "branch": [
+        "CSE",
+        "Civil",
+        "ECE",
+        "EEE",
+        "IT",
+        "Mechanical"
+      ],
+      "college_tier": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3"
+      ],
+      "volunteer_experience": [
+        "No",
+        "Yes"
+      ],
+      "placement_status": [
+        "Not Placed",
+        "Placed"
+      ]
+    }
+  },
+  "split": {
+    "train_rows": 80000,
+    "test_rows": 20000,
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "model_evaluations": {
+    "Logistic Regression": {
+      "accuracy": 0.57005,
+      "macro_f1": 0.5359033649232346,
+      "precision_not_placed": 0.546552039509786,
+      "recall_not_placed": 0.32806324110671936,
+      "f1_not_placed": 0.41001715265866207,
+      "precision_placed": 0.5788894240693594,
+      "recall_placed": 0.77240176276166,
+      "f1_placed": 0.6617895771878073,
+      "classification_report": {
+        "Not Placed": {
+          "precision": 0.546552039509786,
+          "recall": 0.32806324110671936,
+          "f1-score": 0.41001715265866207,
+          "support": 9108.0
+        },
+        "Placed": {
+          "precision": 0.5788894240693594,
+          "recall": 0.77240176276166,
+          "f1-score": 0.6617895771878073,
+          "support": 10892.0
+        },
+        "accuracy": 0.57005,
+        "macro avg": {
+          "precision": 0.5627207317895727,
+          "recall": 0.5502325019341896,
+          "f1-score": 0.5359033649232346,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.5641629791409297,
+          "recall": 0.57005,
+          "f1-score": 0.5471324150572345,
+          "support": 20000.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2988,
+          6120
+        ],
+        [
+          2479,
+          8413
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.5585,
+      "macro_f1": 0.5277175307112774,
+      "precision_not_placed": 0.5240235050120982,
+      "recall_not_placed": 0.3328941589811155,
+      "f1_not_placed": 0.4071438163018665,
+      "precision_placed": 0.5725341212888702,
+      "recall_placed": 0.7471538744032318,
+      "f1_placed": 0.6482912451206883,
+      "classification_report": {
+        "Not Placed": {
+          "precision": 0.5240235050120982,
+          "recall": 0.3328941589811155,
+          "f1-score": 0.4071438163018665,
+          "support": 9108.0
+        },
+        "Placed": {
+          "precision": 0.5725341212888702,
+          "recall": 0.7471538744032318,
+          "f1-score": 0.6482912451206883,
+          "support": 10892.0
+        },
+        "accuracy": 0.5585,
+        "macro avg": {
+          "precision": 0.5482788131504841,
+          "recall": 0.5400240166921737,
+          "f1-score": 0.5277175307112774,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.5504423866364282,
+          "recall": 0.5585,
+          "f1-score": 0.5384727060365968,
+          "support": 20000.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3032,
+          6076
+        ],
+        [
+          2754,
+          8138
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.56955,
+      "macro_f1": 0.5341536314841541,
+      "precision_not_placed": 0.5463840862613869,
+      "recall_not_placed": 0.32268335529205094,
+      "f1_not_placed": 0.4057430800027611,
+      "precision_placed": 0.5780726352506669,
+      "recall_placed": 0.7759823723834006,
+      "f1_placed": 0.662564182965547,
+      "classification_report": {
+        "Not Placed": {
+          "precision": 0.5463840862613869,
+          "recall": 0.32268335529205094,
+          "f1-score": 0.4057430800027611,
+          "support": 9108.0
+        },
+        "Placed": {
+          "precision": 0.5780726352506669,
+          "recall": 0.7759823723834006,
+          "f1-score": 0.662564182965547,
+          "support": 10892.0
+        },
+        "accuracy": 0.56955,
+        "macro avg": {
+          "precision": 0.5622283607560269,
+          "recall": 0.5493328638377257,
+          "f1-score": 0.5341536314841541,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.5636416700409487,
+          "recall": 0.56955,
+          "f1-score": 0.5456078526762943,
+          "support": 20000.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2939,
+          6169
+        ],
+        [
+          2440,
+          8452
+        ]
+      ]
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.5215,
+      "macro_f1": 0.5099995723632632,
+      "precision_not_placed": 0.4704905467552376,
+      "recall_not_placed": 0.4043697848045674,
+      "f1_not_placed": 0.4349315068493151,
+      "precision_placed": 0.554304962208347,
+      "recall_placed": 0.6194454645611458,
+      "f1_placed": 0.5850676378772113,
+      "classification_report": {
+        "Not Placed": {
+          "precision": 0.4704905467552376,
+          "recall": 0.4043697848045674,
+          "f1-score": 0.4349315068493151,
+          "support": 9108.0
+        },
+        "Placed": {
+          "precision": 0.554304962208347,
+          "recall": 0.6194454645611458,
+          "f1-score": 0.5850676378772113,
+          "support": 10892.0
+        },
+        "accuracy": 0.5215,
+        "macro avg": {
+          "precision": 0.5123977544817924,
+          "recall": 0.5119076246828567,
+          "f1-score": 0.5099995723632632,
+          "support": 20000.0
+        },
+        "weighted avg": {
+          "precision": 0.516135877411001,
+          "recall": 0.5215,
+          "f1-score": 0.5166956438071073,
+          "support": 20000.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3683,
+          5425
+        ],
+        [
+          4145,
+          6747
+        ]
+      ]
+    }
+  },
+  "best_model_name": "Logistic Regression",
+  "best_model_evaluation": {
+    "accuracy": 0.57005,
+    "macro_f1": 0.5359033649232346,
+    "precision_not_placed": 0.546552039509786,
+    "recall_not_placed": 0.32806324110671936,
+    "f1_not_placed": 0.41001715265866207,
+    "precision_placed": 0.5788894240693594,
+    "recall_placed": 0.77240176276166,
+    "f1_placed": 0.6617895771878073,
+    "classification_report": {
+      "Not Placed": {
+        "precision": 0.546552039509786,
+        "recall": 0.32806324110671936,
+        "f1-score": 0.41001715265866207,
+        "support": 9108.0
+      },
+      "Placed": {
+        "precision": 0.5788894240693594,
+        "recall": 0.77240176276166,
+        "f1-score": 0.6617895771878073,
+        "support": 10892.0
+      },
+      "accuracy": 0.57005,
+      "macro avg": {
+        "precision": 0.5627207317895727,
+        "recall": 0.5502325019341896,
+        "f1-score": 0.5359033649232346,
+        "support": 20000.0
+      },
+      "weighted avg": {
+        "precision": 0.5641629791409297,
+        "recall": 0.57005,
+        "f1-score": 0.5471324150572345,
+        "support": 20000.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2988,
+        6120
+      ],
+      [
+        2479,
+        8413
+      ]
+    ]
+  },
+  "tuning": {
+    "performed": false,
+    "best_parameters": {},
+    "best_cv_macro_f1": null,
+    "holdout_evaluation": null
+  },
+  "placed_student_numeric_medians": {
+    "age": 21.0,
+    "cgpa": 7.51,
+    "internships_count": 1.0,
+    "projects_count": 3.0,
+    "certifications_count": 2.0,
+    "coding_skill_score": 70.73240463013842,
+    "aptitude_score": 65.46980009765879,
+    "communication_skill_score": 68.44079481116547,
+    "logical_reasoning_score": 66.45154203484508,
+    "hackathons_participated": 1.0,
+    "github_repos": 4.0,
+    "linkedin_connections": 524.0,
+    "mock_interview_score": 70.53541782294417,
+    "attendance_percentage": 84.96118916277541,
+    "backlogs": 0.0,
+    "extracurricular_score": 60.39965190123371,
+    "leadership_score": 55.55054262076521,
+    "sleep_hours": 7.0,
+    "study_hours_per_day": 3.5
+  }
+}
